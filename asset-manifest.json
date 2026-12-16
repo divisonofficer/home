@@ -1,12 +1,13 @@
 {
   "files": {
-    "main.css": "/static/css/main.b5e8835c.css",
-    "main.js": "/static/js/main.de47c880.js",
+    "main.css": "/static/css/main.25a97e24.css",
+    "main.js": "/static/js/main.201c3ebf.js",
     "static/js/787.4b24f717.chunk.js": "/static/js/787.4b24f717.chunk.js",
     "static/media/hackertone_2021.jpeg": "/static/media/hackertone_2021.83e5c44728b8622e2e04.jpeg",
     "static/media/thumb_active_rgb_nir.png": "/static/media/thumb_active_rgb_nir.52bf479d63ea86addbda.png",
     "static/media/hackertone_2019.jpeg": "/static/media/hackertone_2019.bf0be9b2659f1f9fbf05.jpeg",
     "static/media/thumb_rgb_nir.png": "/static/media/thumb_rgb_nir.92db3ce5ea8814acaa49.png",
+    "static/media/thumb_invers3r.png": "/static/media/thumb_invers3r.faf3e475f56d2c45cb48.png",
     "static/media/thumb_hdr_bracketing.png": "/static/media/thumb_hdr_bracketing.d82968f0bd276f6243a0.png",
     "static/media/thumb_dual_exposure.png": "/static/media/thumb_dual_exposure.d30820a9b513776c4a2e.png",
     "static/media/jinnyeong.jpeg": "/static/media/jinnyeong.f484df6aa042f92fa3ea.jpeg",
@@ -15,12 +16,12 @@
     "static/media/minerinc.png": "/static/media/minerinc.cc689d390179e9a8e4a4.png",
     "static/media/bearrobotics.jpeg": "/static/media/bearrobotics.797f830cad63e7d84081.jpeg",
     "index.html": "/index.html",
-    "main.b5e8835c.css.map": "/static/css/main.b5e8835c.css.map",
-    "main.de47c880.js.map": "/static/js/main.de47c880.js.map",
+    "main.25a97e24.css.map": "/static/css/main.25a97e24.css.map",
+    "main.201c3ebf.js.map": "/static/js/main.201c3ebf.js.map",
     "787.4b24f717.chunk.js.map": "/static/js/787.4b24f717.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b5e8835c.css",
-    "static/js/main.de47c880.js"
+    "static/css/main.25a97e24.css",
+    "static/js/main.201c3ebf.js"
   ]
 }
