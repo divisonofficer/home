@@ -329,6 +329,10 @@
   &:last-child { border-bottom: none; }
 }
 
+.ds-pubgroup {
+  margin-top: var(--space-9);
+}
+
 .ds-pub--no-thumb {
   grid-template-columns: minmax(0, 1fr);
 }

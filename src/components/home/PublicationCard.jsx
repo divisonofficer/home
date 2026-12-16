@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { SectionHead, AuthorList } from "../design/DesignSystem";
+import { SectionHead, AuthorList, Eyebrow } from "../design/DesignSystem";
 
 const LINK_META = {
   page: { label: "Project", icon: "fas fa-folder-open" },
@@ -97,13 +97,28 @@ const PublicationEntry = ({ value }) => {
   );
 };
 
-const Publications = ({ heading, eyebrow, publications }) => (
-  <section id="publications" className="ds-section">
-    <SectionHead eyebrow={eyebrow} title={heading} />
-    {publications.map((publication, index) => (
-      <PublicationEntry key={`publication-${index}`} value={publication} />
-    ))}
-  </section>
-);
+const PublicationList = ({ items }) =>
+  items.map((publication) => (
+    <PublicationEntry key={publication.title} value={publication} />
+  ));
+
+// Published papers lead; submissions still in review follow under their own label.
+const Publications = ({ heading, eyebrow, publications }) => {
+  const published = publications.filter((item) => item.status !== "review");
+  const inReview = publications.filter((item) => item.status === "review");
+
+  return (
+    <section id="publications" className="ds-section">
+      <SectionHead eyebrow={eyebrow} title={heading} />
+      <PublicationList items={published} />
+      {inReview.length > 0 && (
+        <div className="ds-pubgroup">
+          <Eyebrow variant="plain">Under Review</Eyebrow>
+          <PublicationList items={inReview} />
+        </div>
+      )}
+    </section>
+  );
+};
 
 export default Publications;
