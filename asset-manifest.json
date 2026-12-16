@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.25a97e24.css",
-    "main.js": "/static/js/main.201c3ebf.js",
+    "main.js": "/static/js/main.e33f75a8.js",
     "static/js/787.4b24f717.chunk.js": "/static/js/787.4b24f717.chunk.js",
     "static/media/hackertone_2021.jpeg": "/static/media/hackertone_2021.83e5c44728b8622e2e04.jpeg",
     "static/media/thumb_active_rgb_nir.png": "/static/media/thumb_active_rgb_nir.52bf479d63ea86addbda.png",
@@ -10,6 +10,7 @@
     "static/media/thumb_invers3r.png": "/static/media/thumb_invers3r.faf3e475f56d2c45cb48.png",
     "static/media/thumb_hdr_bracketing.png": "/static/media/thumb_hdr_bracketing.d82968f0bd276f6243a0.png",
     "static/media/thumb_dual_exposure.png": "/static/media/thumb_dual_exposure.d30820a9b513776c4a2e.png",
+    "static/media/thumb_taming_vla.png": "/static/media/thumb_taming_vla.19e4db123295ae16b799.png",
     "static/media/jinnyeong.jpeg": "/static/media/jinnyeong.f484df6aa042f92fa3ea.jpeg",
     "static/media/2022_icpc.jpg": "/static/media/2022_icpc.43446f51f4b3fdde85be.jpg",
     "static/media/2022_skkuscholaship.jpg": "/static/media/2022_skkuscholaship.b26c3dfd11dec33aa0b9.jpg",
@@ -17,11 +18,11 @@
     "static/media/bearrobotics.jpeg": "/static/media/bearrobotics.797f830cad63e7d84081.jpeg",
     "index.html": "/index.html",
     "main.25a97e24.css.map": "/static/css/main.25a97e24.css.map",
-    "main.201c3ebf.js.map": "/static/js/main.201c3ebf.js.map",
+    "main.e33f75a8.js.map": "/static/js/main.e33f75a8.js.map",
     "787.4b24f717.chunk.js.map": "/static/js/787.4b24f717.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.25a97e24.css",
-    "static/js/main.201c3ebf.js"
+    "static/js/main.e33f75a8.js"
   ]
 }
