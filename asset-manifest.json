@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.25a97e24.css",
-    "main.js": "/static/js/main.e33f75a8.js",
+    "main.js": "/static/js/main.b0684467.js",
     "static/js/787.4b24f717.chunk.js": "/static/js/787.4b24f717.chunk.js",
     "static/media/hackertone_2021.jpeg": "/static/media/hackertone_2021.83e5c44728b8622e2e04.jpeg",
     "static/media/thumb_active_rgb_nir.png": "/static/media/thumb_active_rgb_nir.52bf479d63ea86addbda.png",
@@ -18,11 +18,11 @@
     "static/media/bearrobotics.jpeg": "/static/media/bearrobotics.797f830cad63e7d84081.jpeg",
     "index.html": "/index.html",
     "main.25a97e24.css.map": "/static/css/main.25a97e24.css.map",
-    "main.e33f75a8.js.map": "/static/js/main.e33f75a8.js.map",
+    "main.b0684467.js.map": "/static/js/main.b0684467.js.map",
     "787.4b24f717.chunk.js.map": "/static/js/787.4b24f717.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.25a97e24.css",
-    "static/js/main.e33f75a8.js"
+    "static/js/main.b0684467.js"
   ]
 }
