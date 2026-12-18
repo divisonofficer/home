@@ -50,6 +50,25 @@ const publications = {
       // video
     },
     {
+      title:
+        "Taming VLAs under Robot Execution Errors: Self-Compensation and Stress Testing",
+      authors: [
+        "Sohyun Lee",
+        "Yoonjae Baek",
+        "Jaesang Won",
+        "Jinnyeong Kim",
+        "Hyunwoo Kang",
+        "Seung-Hwan Baek",
+        "Ivan Laptev",
+        "Suha Kwak",
+      ],
+      year: "ICLR 2027",
+      thumbnail: require("../assets/thumb/thumb_taming_vla.png"),
+      pdf: "https://arxiv.org/abs/2609.37334",
+      abstract:
+        "Vision-language-action (VLA) policies often fail when a robot's executed motion deviates from their commanded action. Such execution errors arise from the robot's mechanics and operating conditions, such as wear and payload changes. We propose self-compensating VLA, a deployment-time adaptation method that enables a VLA policy to pre-compensate for the robot's execution errors when generating commands. Without task rewards or labels, it updates the policy online using the residual between the action commanded by a VLA and the motion executed by the robot. To stress-test VLA robustness across execution conditions that are impractical to cover with physical robots alone, we introduce RoboStress, a controlled simulation benchmark. It combines established joint-level models of friction, backlash, compliance, and gravity-compensation error into seven deployment scenarios whose execution errors depend on the robot's state and motion history. On RoboStress, self-compensating VLA achieves higher average task success than both the base policies and methods that build in robustness during training. On two physical robot arms with different usage histories, it raises the average task success rate by more than 30 percentage points on each arm, and the gains extend to objects not seen in the task demonstrations.",
+    },
+    {
       title: "Snapshot Polarimetric Display Inverse Rendering",
       authors: [
         "Seokjun Choi*",
@@ -90,26 +109,6 @@ const publications = {
       pdf: "https://arxiv.org/abs/2612.23760",
       abstract:
         "Inverse rendering recovers scene geometry and spatially varying reflectance from images. Conventional inverse rendering pipelines first capture all images and then process the collected data to reconstruct geometry and reflectance. This separation makes the results available only after the acquisition session. We address this limitation by proposing Invers3R, the first scene-scale streaming inverse rendering method, which updates reconstruction results as new observations arrive. This allows intermediate results to be inspected during acquisition and enables online applications. Invers3R takes unposed image streams as input and estimates an updated pointcloud with each incoming image, assigning albedo, surface normal, metallicity, and roughness to each 3D point. Invers3R extends a multi-layer 3D memory with appearance features. To train and evaluate Invers3R, we built and released a large-scale, realistic synthetic dataset and collected a real-world evaluation dataset. We found that Invers3R not only estimates accurate reflectance parameters but also improves 3D reconstruction accuracy. Using Invers3R, we demonstrate new applications in future-view relighting and material-aware robotic reasoning.",
-    },
-    {
-      title:
-        "Taming VLAs under Robot Execution Errors: Self-Compensation and Stress Testing",
-      authors: [
-        "Sohyun Lee",
-        "Yoonjae Baek",
-        "Jaesang Won",
-        "Jinnyeong Kim",
-        "Hyunwoo Kang",
-        "Seung-Hwan Baek",
-        "Ivan Laptev",
-        "Suha Kwak",
-      ],
-      status: "review",
-      year: "Under review at ICLR 2027",
-      thumbnail: require("../assets/thumb/thumb_taming_vla.png"),
-      pdf: "https://arxiv.org/abs/2609.37334",
-      abstract:
-        "Vision-language-action (VLA) policies often fail when a robot's executed motion deviates from their commanded action. Such execution errors arise from the robot's mechanics and operating conditions, such as wear and payload changes. We propose self-compensating VLA, a deployment-time adaptation method that enables a VLA policy to pre-compensate for the robot's execution errors when generating commands. Without task rewards or labels, it updates the policy online using the residual between the action commanded by a VLA and the motion executed by the robot. To stress-test VLA robustness across execution conditions that are impractical to cover with physical robots alone, we introduce RoboStress, a controlled simulation benchmark. It combines established joint-level models of friction, backlash, compliance, and gravity-compensation error into seven deployment scenarios whose execution errors depend on the robot's state and motion history. On RoboStress, self-compensating VLA achieves higher average task success than both the base policies and methods that build in robustness during training. On two physical robot arms with different usage histories, it raises the average task success rate by more than 30 percentage points on each arm, and the gains extend to objects not seen in the task demonstrations.",
     },
   ],
 };
